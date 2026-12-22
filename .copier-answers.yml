@@ -1,0 +1,8 @@
+# Written by the platform and used for upgrades. Do not edit.
+_commit: v1.1.0
+_src_path: https://github.com/hassanahsan843-pixel/Kubernetes-Internal-Developer-Platform-.git
+description: Created by the platform's end-to-end test
+service: demo-worker-f783ed
+team: golden-f783ed
+template: worker
+tier: 3

@@ -1,0 +1,6 @@
+# Development settings for demo-worker-f783ed. Released together with the image.
+replicas: 2
+hostname: demo-worker-f783ed.idp.localhost
+resources:
+  requests: {cpu: 50m, memory: 96Mi}
+  limits: {cpu: 500m, memory: 192Mi}

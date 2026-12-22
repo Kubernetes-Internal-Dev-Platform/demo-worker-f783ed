@@ -1,0 +1,7 @@
+# Who owns this service and how critical it is.
+name: demo-worker-f783ed
+description: "Created by the platform\u0027s end-to-end test"
+team: golden-f783ed
+tier: 3
+runtime: python
+template: worker
